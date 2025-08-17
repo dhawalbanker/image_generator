@@ -1,0 +1,35 @@
+# --- Stable Diffusion XL Image Generation Configuration ---
+# Use this file to control the image generation process.
+# Lines starting with # are comments and are ignored.
+
+# Model to use from Hugging Face. SDXL models are highly recommended.
+model_id: stabilityai/stable-diffusion-xl-base-1.0
+
+# The main description of the image you want to create.
+# Be descriptive! Use keywords that evoke a style (e.g., photorealistic, cinematic).
+# NOTE: Prompt has been shortened to fit within the 77-token CLIP limit for SDXL.
+prompt: Photorealistic infant Krishna with a peacock feather, playing flute in vibrant Janmashtami celebration, adorned in colorful silks, glittering jewels, surrounded by vivid flowers and joyful, dancing devotees
+
+# The negative prompt. Describe what you want to AVOID in the image.
+# This is critical for getting high-quality results.
+negative_prompt: low quality, blurry, ugly, deformed, mutated hands, extra limbs, extra fingers, poorly drawn faces, watermark, signature, text, jpeg artifacts, worst quality
+
+# Image dimensions. SDXL works best with 1024x1024., 320x240, 720x480, 1280x720, 1920x1080, 2560x1440, 3840x2160
+width: 1280
+height: 720
+
+# Number of inference steps. More steps can increase detail but take longer. (50 is a good balance)
+num_inference_steps: 30
+
+# Guidance scale. How strictly the model should follow the prompt. (7.5 to 8.5 is typical)
+guidance_scale: 8
+
+# Seed for reproducibility. Use -1 for a random image each time.
+# Use any other positive number to get the same image for the same prompt.
+seed: -1
+
+# The name of the output folder (will be created inside the main output directory).
+output_folder: Krishna
+
+save_intermediate_steps: true
+save_every_n_steps: 10

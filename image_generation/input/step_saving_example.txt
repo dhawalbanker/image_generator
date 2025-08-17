@@ -1,0 +1,11 @@
+model_id: stabilityai/stable-diffusion-xl-base-1.0
+prompt: a beautiful sunset over mountains, digital art
+negative_prompt: low quality, blurry, distorted
+width: 512
+height: 512
+num_inference_steps: 20
+guidance_scale: 7.5
+seed: 42
+output_folder: sunset_mountains
+save_intermediate_steps: true
+save_every_n_steps: 2
